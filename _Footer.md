@@ -1,0 +1,1 @@
+Das Wiki zum `discord.js` Testlabor von MisterGamingTV
